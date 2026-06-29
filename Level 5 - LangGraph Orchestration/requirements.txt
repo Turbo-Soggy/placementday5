@@ -1,0 +1,10 @@
+# LangGraph pipeline dependencies
+langgraph>=0.0.26
+langchain-core>=0.1.30
+langchain-openai>=0.0.8
+langchain-groq>=0.0.1
+langchain-google-genai>=0.0.10
+python-dotenv>=1.0.0
+pydantic>=2.6.0
+psycopg2-binary>=2.9.9
+pytest>=8.0.0
